@@ -1,0 +1,33 @@
+<div class="container">
+  <div class="card shadow mb-4">
+    <div class="card-body">
+      <table class="table table-striped">
+        <thead>
+          <tr>
+            <th colspan="6">Liste des Chansons</th>
+          </tr>
+          <tr>
+            <th>Id</th>
+            <th>Titre</th>
+            <th>Artiste</th>
+            <th>Album</th>
+            <th>Date de Sortie</th>
+            <th>Genre</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (chanson of chansons; track chanson) {
+            <tr>
+              <td>{{ chanson.idChanson }}</td>
+              <td>{{ chanson.titreChanson }}</td>
+              <td>{{ chanson.artiste }}</td>
+              <td>{{ chanson.album }}</td>
+              <td>{{ chanson.datesSortie | date:'dd/MM/yyyy' }}</td>
+              <td>{{ chanson.genre }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
